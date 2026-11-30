@@ -11,7 +11,7 @@ Software Engineering and Management student at **TU Graz**. C and C++ are my str
 | [**claude-multi-agent-web-hub**](https://github.com/Queezo1/claude-multi-agent-web-hub) | Orchestrated agent pipeline: research, build, and a separate checker agent that verifies every result in 13 steps | Claude Code · Playwright · WebGL |
 | [**vinted-monitoring-bot**](https://github.com/Queezo1/vinted-monitoring-bot) | Discord bot that posts new listings for saved search filters; 11,000+ listings posted, 154 tests | Python · asyncio · SQLite |
 | [**tu-graz-projects**](https://github.com/Queezo1/tu-graz-projects) | University projects, e.g. a chess variant with an alpha-beta AI (team of three, first team to pass all test cases) | C++20 · Java · Spring Boot |
-| [**paulpignitter.com**](https://paulpignitter.com) | My portfolio: React, Three.js particles and a raw WebGL shader, tested with Playwright and axe | TypeScript · React · Three.js |
+| [**paulpignitter.com**](https://github.com/Queezo1/paulpignitter.com) | Source of my portfolio ([live](https://paulpignitter.com)): GPU particles, WebGL shaders, Playwright and axe tests in CI | TypeScript · React · Three.js |
 
 #### Contact
 
