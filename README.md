@@ -1,0 +1,18 @@
+### Hi, I'm Paul 👋
+
+Software Engineering and Management student at **TU Graz**. C and C++ are my strongest languages; I pick up new ones quickly, most recently TypeScript/React and Python. Lately I spend a lot of time on agentic AI: orchestrating several Claude Code agents so that one builds and an independent one checks.
+
+**Looking for an internship in Graz, ideally from August 2027.**
+
+#### Selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**claude-multi-agent-web-hub**](https://github.com/Queezo1/claude-multi-agent-web-hub) | Orchestrated agent pipeline: research, build, and a separate checker agent that verifies every result in 13 steps | Claude Code · Playwright · WebGL |
+| [**vinted-monitoring-bot**](https://github.com/Queezo1/vinted-monitoring-bot) | Discord bot that posts new listings for saved search filters; 11,000+ listings posted, 154 tests | Python · asyncio · SQLite |
+| [**tu-graz-projects**](https://github.com/Queezo1/tu-graz-projects) | University projects, e.g. a chess variant with an alpha-beta AI (team of three, first team to pass all test cases) | C++20 · Java · Spring Boot |
+| [**paulpignitter.com**](https://paulpignitter.com) | My portfolio: React, Three.js particles and a raw WebGL shader, tested with Playwright and axe | TypeScript · React · Three.js |
+
+#### Contact
+
+[paulpignitter.com](https://paulpignitter.com) · [paul@paulpignitter.com](mailto:paul@paulpignitter.com) · [LinkedIn](https://www.linkedin.com/in/paul-pignitter-9762b636b/)
